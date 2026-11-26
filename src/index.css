@@ -1,0 +1,15 @@
+@import '@fontsource/roboto/300.css';
+@import '@fontsource/roboto/400.css';
+@import '@fontsource/roboto/500.css';
+@import '@fontsource/roboto/700.css';
+
+@import 'bootstrap/dist/css/bootstrap-grid.min.css';
+@import 'bootstrap/dist/css/bootstrap-utilities.css';
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+body {
+  background-color: #ffffff; /* Cambia a blanco */
+  color: #000000;            /* Cambia el texto a negro para que sea legible */
+  
+  
+}
